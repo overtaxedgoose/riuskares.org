@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ri'us Kares | Personal care essentials for west Georgia</title>
+<meta name="description" content="Ri'us Kares is a west Georgia nonprofit that provides personal care essentials to children at school and stocks community pantries with the same items. Treat people with respect and dignity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a calm navy opening that holds the logo and the respect-and-dignity
+   message, then quiet cream sections. Coral is used sparingly, for the heart and for actions. */
+:root {
+  --paper: #f7ede0;      /* brand cream */
+  --surface: #fffaf3;
+  --ink: #192e49;        /* brand navy */
+  --muted: #4f5d70;
+  --link: #a8402b;       /* deeper coral, readable as text on cream */
+  --accent: #e97865;     /* brand coral */
+  --on-accent: #192e49;
+  --line: #e3d4c1;
+  --font-display: "Figtree", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", Verdana, sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+img { max-width: 100%; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.05; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; letter-spacing: -0.015em; line-height: 1.12; }
+h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
+h3 { font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+p { margin: 0; max-width: 62ch; }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+/* Draft markers */
+.draftbar { background: var(--accent); color: var(--on-accent); font-size: 0.95rem; }
+.draftbar .wrap { padding: 0.55rem 0; }
+.tbd {
+  border: 2px dashed var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-radius: 6px;
+  padding: 0.05em 0.4em;
+}
+.tbd-block { display: block; padding: 0.8rem 1rem; }
+
+/* Header */
+header.site { border-bottom: 1px solid var(--line); background: var(--paper); }
+header.site .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; padding: 0.9rem 0; }
+.wordmark { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+.wordmark span { color: var(--link); }
+.wordmark svg { width: 2.5rem; height: auto; flex: none; }
+nav.main { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-left: auto; align-items: center; }
+nav.main a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.98rem; padding: 0.3rem 0; }
+nav.main a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
+
+.btn {
+  display: inline-block; font: 700 1rem var(--font-body); text-decoration: none; cursor: pointer;
+  padding: 0.8rem 1.4rem; border-radius: 999px; border: 2px solid var(--ink);
+  background: transparent; color: var(--ink); transition: transform 0.12s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+nav.main a.btn { padding: 0.5rem 1.1rem; color: var(--on-accent); }
+nav.main a.btn:hover { text-decoration: none; }
+
+/* Hero */
+.hero { background: var(--ink); color: var(--paper); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 3rem; align-items: center; padding: 4.5rem 0 5rem; }
+.hero h1 { color: #ffffff; }
+.hero h1 em { font-style: normal; color: var(--accent); }
+.hero .lede { font-size: 1.2rem; margin-top: 1.4rem; max-width: 48ch; color: var(--paper); }
+.hero .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 2rem; }
+.hero .btn { border-color: var(--paper); color: var(--paper); }
+.hero .btn.primary { border-color: var(--accent); color: var(--on-accent); }
+.hero :focus-visible { outline-color: #ffffff; }
+.emblem { display: grid; justify-items: center; gap: 1.1rem; text-align: center; }
+.emblem svg { width: min(15rem, 70%); height: auto; }
+.emblem .name { font: 800 clamp(2rem, 4vw, 2.8rem)/1 var(--font-display); color: #ffffff; }
+.emblem .name span { color: var(--accent); }
+.values { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; }
+.promise-line { font-size: 0.98rem; max-width: none; }
+
+/* Sections */
+section { padding: 4.5rem 0; border-top: 1px solid var(--line); }
+section.alt { background: var(--surface); }
+.sec-head { display: grid; gap: 1rem; margin-bottom: 2.5rem; }
+.sec-head p { color: var(--muted); font-size: 1.15rem; }
+
+.programs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--paper); }
+.program { padding: 2rem; display: grid; gap: 0.9rem; align-content: start; }
+.program + .program { border-left: 1px solid var(--line); }
+.program .who { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--link); }
+.program ul { margin: 0; padding-left: 1.1rem; color: var(--muted); }
+
+/* Request form */
+.request { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 3rem; align-items: start; }
+.promise { display: grid; gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.promise li { padding-left: 1.1rem; border-left: 3px solid var(--accent); }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 1.75rem; display: grid; gap: 1.25rem; }
+section:not(.alt) .card { background: var(--surface); }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.field { display: grid; gap: 0.35rem; min-width: 0; }
+label, legend { font-weight: 700; font-size: 0.98rem; }
+.hint { font-size: 0.9rem; color: var(--muted); font-weight: 400; }
+input[type="text"], input[type="email"], input[type="number"], select, textarea {
+  font: inherit; color: var(--ink); background: var(--surface); width: 100%;
+  border: 2px solid var(--line); border-radius: 8px; padding: 0.65rem 0.75rem;
+}
+section:not(.alt) input, section:not(.alt) select, section:not(.alt) textarea { background: var(--paper); }
+input:focus, select:focus, textarea:focus { border-color: var(--ink); outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 55%, transparent); }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+legend { padding: 0; margin-bottom: 0.6rem; }
+.checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem 1rem; }
+.checks label { font-weight: 400; display: flex; gap: 0.55rem; align-items: flex-start; }
+.checks input { width: 1.15rem; height: 1.15rem; margin-top: 0.25rem; accent-color: var(--ink); flex: none; }
+.status { display: none; border-radius: 8px; padding: 0.8rem 1rem; border: 2px dashed var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.status.show { display: block; }
+
+/* Pantries */
+.pantry { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
+.stock { columns: 2; column-gap: 2rem; margin: 1rem 0 0; padding-left: 1.1rem; }
+.stock li { break-inside: avoid; }
+.spots { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
+.note { color: var(--muted); margin-top: 1rem; }
+
+/* Give */
+.ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.way { display: grid; gap: 0.8rem; align-content: start; padding-top: 1.2rem; border-top: 3px solid var(--accent); }
+.way p { color: var(--muted); }
+.way .btn { justify-self: start; margin-top: 0.4rem; }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
+.stack { display: grid; gap: 1rem; align-content: start; }
+.tasks { margin: 0; padding-left: 1.1rem; }
+
+footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3rem; font-size: 0.95rem; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: baseline; }
+
+@media (max-width: 820px) {
+  .hero .wrap, .request, .pantry, .two, .programs, .ways { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap { padding: 2.5rem 0 3.5rem; gap: 2.5rem; }
+  .program + .program { border-left: 0; border-top: 1px solid var(--line); }
+  nav.main { margin-left: 0; width: 100%; }
+  section { padding: 3.25rem 0; }
+}
+@media (max-width: 480px) {
+  .row, .checks { grid-template-columns: minmax(0, 1fr); }
+  .stock { columns: 1; }
+}
+</style>
+</head>
+<body>
+
+
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="Ri'us Kares home"><svg viewBox="0 0 120 84" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 44C40 31 39 8 52 8c5 0 8 4 8 7 0-3 3-7 8-7 13 0 12 23-8 36Z" fill="#e97865"/><path d="M53 66C36 60 23 46 21 30c-.6-5 5-6 7-2 5 12 13 20 25 25" stroke="#192e49"/><path d="M67 66c17-6 30-20 32-36 .6-5-5-6-7-2-5 12-13 20-25 25" stroke="#192e49"/></svg><span style="color:var(--ink)">Ri'us</span><span>Kares</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#what-we-do">What we do</a>
+      <a href="#request">Request items</a>
+      <a href="#pantries">Pantries</a>
+      <a href="#volunteer">Volunteer</a>
+      <a href="#about">About</a>
+      <a class="btn primary" href="#give">Give</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Treat people with <em>respect and dignity.</em></h1>
+        <p class="lede">That is where our work begins. Ri'us Kares quietly provides personal care essentials to children at school and stocks community pantries with the same essentials for families across west Georgia.</p>
+        <div class="actions">
+          <a class="btn primary" href="#give">Ways to give</a>
+          <a class="btn" href="#request">Request items for a student</a>
+        </div>
+      </div>
+      <div class="emblem">
+        <svg viewBox="0 0 120 84" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 44C40 31 39 8 52 8c5 0 8 4 8 7 0-3 3-7 8-7 13 0 12 23-8 36Z" fill="#e97865"/><path d="M53 66C36 60 23 46 21 30c-.6-5 5-6 7-2 5 12 13 20 25 25" stroke="#e97865"/><path d="M67 66c17-6 30-20 32-36 .6-5-5-6-7-2-5 12-13 20-25 25" stroke="#e97865"/></svg>
+        <div class="name">Ri'us <span>Kares</span></div>
+        <div class="values">Compassion · Dignity · Hope</div>
+        <p class="promise-line">Providing essentials. Restoring confidence. Inspiring hope.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="what-we-do" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Everyday essentials, given with care</h2>
+        <p>Having what you need to feel clean, comfortable and ready for the day is part of being treated with dignity. We help in two ways.</p>
+      </div>
+      <div class="programs">
+        <div class="program">
+          <div class="who">For students</div>
+          <h3>Care items at school</h3>
+          <p>We supply schools with personal care items that students can receive privately, through a counselor, nurse or teacher they trust.</p>
+          <ul>
+            <li>Hygiene basics such as soap, toothpaste and deodorant</li>
+            <li>Period products</li>
+            <li>Other personal needs a school tells us about</li>
+          </ul>
+          <p><a href="#request">Request items for a student</a></p>
+        </div>
+        <div class="program">
+          <div class="who">For neighbors</div>
+          <h3>Community pantries</h3>
+          <p>We stock community pantries with the same personal care items we give to schools. Anyone is welcome to take what they need, with no forms and no questions.</p>
+          <ul>
+            <li>Soap, shampoo and deodorant</li>
+            <li>Toothbrushes and toothpaste</li>
+            <li>Period products</li>
+          </ul>
+          <p><a href="#pantries">See what pantries need</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="request">
+    <div class="wrap request">
+      <div>
+        <div class="sec-head" style="margin-bottom:0">
+          <h2>Request items for a student</h2>
+          <p>Let us know what would help and which school to bring it to. We will take care of the rest.</p>
+        </div>
+        <ul class="promise">
+          <li><strong>Private and respectful.</strong> We never ask for a student's name, only the school and a grade range.</li>
+          <li><strong>No cost.</strong> Items are free to students and schools.</li>
+        </ul>
+      </div>
+
+      <div class="card soon">
+        <h3>Online requests are opening soon</h3>
+        <p>School staff will be able to tell us here what a student needs, such as soap, a toothbrush and toothpaste, deodorant, shampoo, period products or clean socks.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pantries" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Community pantries</h2>
+        <p>Community pantries often run short on hygiene items, which food assistance does not cover. We keep them stocked with personal care essentials so neighbors can take what they need.</p>
+      </div>
+      <div class="pantry">
+        <div>
+          <h3>What pantries need most</h3>
+          <ul class="stock">
+            <li>Soap and body wash</li>
+            <li>Shampoo and conditioner</li>
+            <li>Deodorant</li>
+            <li>Toothbrushes and toothpaste</li>
+            <li>Period products</li>
+            <li>Hairbrushes and combs</li>
+            <li>Lotion and lip balm</li>
+            <li>Body wipes</li>
+            <li>Laundry soap</li>
+            <li>Razors and shaving cream</li>
+          </ul>
+          <p class="note">Please give only new, unopened items.</p>
+        </div>
+        <div>
+          <h3>Pantries we help fill</h3>
+          <p class="note">Pantry locations will be listed here soon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="give">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Three ways to give</h2>
+        <p>Every gift helps a child or a neighbor in west Georgia feel cared for.</p>
+      </div>
+      <div class="ways">
+        <div class="way">
+          <h3>Give money</h3>
+          <p>Money lets us buy exactly what schools ask for, in bulk, when they ask for it.</p>
+          <p><strong>Online giving is coming soon.</strong></p>
+        </div>
+        <div class="way">
+          <h3>Give items</h3>
+          <p>New, unopened, full-size or travel-size care items. They go to students at school and to community pantries.</p>
+          <p><strong>Drop-off locations are coming soon.</strong></p>
+        </div>
+        <div class="way">
+          <h3>Host a drive</h3>
+          <p>Churches, businesses, classes and teams can collect care items for students and pantries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="volunteer" class="alt">
+    <div class="wrap two">
+      <div class="stack">
+        <h2>Volunteer</h2>
+        <p>An hour of your time goes a long way. Families, youth groups and coworkers are welcome.</p>
+      </div>
+      <div class="stack">
+        <h3>Jobs that need hands</h3>
+        <ul class="tasks">
+          <li>Sort and pack care items</li>
+          <li>Deliver to schools</li>
+          <li>Restock a community pantry near you</li>
+          <li>Run a collection drive</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap two">
+      <div class="stack">
+        <h2>About Ri'us Kares</h2>
+        <p>Ri'us Kares is a nonprofit based in west Georgia. We help children in school with personal care items and other needs, and we stock community pantries with the same care items. Everything we do comes back to one belief: treat people with respect and dignity.</p>
+      </div>
+      <div class="stack" id="contact">
+        <h3>Contact</h3>
+        <p>Contact details are coming soon.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--ink)">Ri'us Kares</strong> · West Georgia · riuskares.org</div>
+  </div>
+</footer>
+
+</body>
+</html>
