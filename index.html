@@ -136,11 +136,6 @@ legend { padding: 0; margin-bottom: 0.6rem; }
 .spots { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
 .note { color: var(--muted); margin-top: 1rem; }
 
-/* Local help */
-.help { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
-.help .spots li { padding-left: 1rem; border-left: 3px solid var(--accent); }
-#local-help .note { margin-top: 2.5rem; }
-
 /* Give */
 .ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
 .way { display: grid; gap: 0.8rem; align-content: start; padding-top: 1.2rem; border-top: 3px solid var(--accent); }
@@ -155,7 +150,7 @@ footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3rem; font-size: 0
 footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: baseline; }
 
 @media (max-width: 820px) {
-  .hero .wrap, .request, .pantry, .help, .two, .programs, .ways { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .request, .pantry, .two, .programs, .ways { grid-template-columns: minmax(0, 1fr); }
   .hero .wrap { padding: 2.5rem 0 3.5rem; gap: 2.5rem; }
   .program + .program { border-left: 0; border-top: 1px solid var(--line); }
   nav.main { margin-left: 0; width: 100%; }
@@ -179,7 +174,6 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
       <a href="#pantries">Pantries</a>
       <a href="#volunteer">Volunteer</a>
       <a href="#about">About</a>
-      <a href="#local-help">Local help</a>
       <a class="btn primary" href="#give">Give</a>
     </nav>
   </div>
@@ -401,42 +395,6 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
         <p>School staff, pantry hosts, donors and volunteers can all reach us by email.</p>
         <p><a href="mailto:hello@riuskares.org"><strong>hello@riuskares.org</strong></a></p>
       </div>
-    </div>
-  </section>
-
-  <section id="local-help" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>More help in west Georgia</h2>
-        <p>Other groups in our area can help with food, clothing, health care and bills. Hours and rules change often, so please call before you go.</p>
-      </div>
-      <div class="help">
-        <div class="help-group">
-          <h3>Food and clothing</h3>
-          <ul class="spots">
-            <li><strong>Manna House</strong> · Carrollton<br>Food pantry. <a href="tel:+17708345755">770-834-5755</a></li>
-            <li><strong>The Salvation Army</strong> · Carrollton<br>Food, plus help with rent and utilities. <a href="tel:+17708300120">770-830-0120</a></li>
-            <li><strong>Lifeline Mission</strong> · Villa Rica<br>Drive-thru food pantry and clothes closet. <a href="tel:+17708329605">770-832-9605</a></li>
-            <li><strong>Warehouse of Hope</strong> · Douglasville<br>Food, baby needs and pet food. <a href="tel:+17704890509">770-489-0509</a></li>
-            <li><strong>One Roof Outreach</strong> · Newnan<br>Food, clothing and rent help for Coweta County. <a href="tel:+17706837705">770-683-7705</a></li>
-            <li><strong>The Salvation Army</strong> · LaGrange<br>Food, clothing, rent and utility help for Troup County. <a href="tel:+17068846842">706-884-6842</a></li>
-          </ul>
-        </div>
-        <div class="help-group">
-          <h3>Health care</h3>
-          <ul class="spots">
-            <li><strong>Carroll County Health Department</strong> · Carrollton<br>Public health services. <a href="tel:+17708366667">770-836-6667</a></li>
-            <li><strong>YourTown Health</strong> · Carrollton<br>Community health center. Appointments needed. <a href="tel:+17708342255">770-834-2255</a></li>
-            <li><strong>Rapha Clinic of West Georgia</strong> · Bowdon and Temple<br>Free medical and low-cost dental care for uninsured adults.</li>
-          </ul>
-          <h3 style="margin-top:2rem">Bills and benefits</h3>
-          <ul class="spots">
-            <li><strong>Community Action for Improvement (CAFI)</strong><br>Heating, cooling and water bill help for Carroll, Coweta, Heard, Meriwether and Troup counties. <a href="tel:+17068842651">706-884-2651</a></li>
-            <li><strong>Georgia DFCS</strong><br>Apply for SNAP food benefits and Medicaid. <a href="tel:+18774234746">877-423-4746</a></li>
-          </ul>
-        </div>
-      </div>
-      <p class="note"><strong>In a crisis?</strong> Call or text <a href="tel:988">988</a> for the Suicide &amp; Crisis Lifeline. For domestic violence help, call Georgia's 24-hour hotline at <a href="tel:+18003342836">1-800-334-2836</a>. In an emergency, call 911.</p>
     </div>
   </section>
 
