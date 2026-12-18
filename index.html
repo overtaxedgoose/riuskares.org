@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ri'us Kares | Personal care essentials for west Georgia</title>
-<meta name="description" content="Ri'us Kares is a west Georgia nonprofit that provides personal care essentials to children at school and stocks community pantries with the same items. Treat people with respect and dignity.">
+<title>Ri'US KARES | Personal care essentials for west Georgia</title>
+<meta name="description" content="Ri'US KARES is a west Georgia nonprofit that provides personal care essentials to children at school and stocks community pantries with the same items. Treat people with respect and dignity.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Figtree:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -167,7 +167,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
 
 <header class="site">
   <div class="wrap">
-    <a class="wordmark" href="#top" aria-label="Ri'us Kares home"><svg viewBox="0 0 120 84" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 44C40 31 39 8 52 8c5 0 8 4 8 7 0-3 3-7 8-7 13 0 12 23-8 36Z" fill="#e97865"/><path d="M53 66C36 60 23 46 21 30c-.6-5 5-6 7-2 5 12 13 20 25 25" stroke="#192e49"/><path d="M67 66c17-6 30-20 32-36 .6-5-5-6-7-2-5 12-13 20-25 25" stroke="#192e49"/></svg><span style="color:var(--ink)">Ri'us</span><span>Kares</span></a>
+    <a class="wordmark" href="#top" aria-label="Ri'US KARES home"><svg viewBox="0 0 120 84" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 44C40 31 39 8 52 8c5 0 8 4 8 7 0-3 3-7 8-7 13 0 12 23-8 36Z" fill="#e97865"/><path d="M53 66C36 60 23 46 21 30c-.6-5 5-6 7-2 5 12 13 20 25 25" stroke="#192e49"/><path d="M67 66c17-6 30-20 32-36 .6-5-5-6-7-2-5 12-13 20-25 25" stroke="#192e49"/></svg><span style="color:var(--ink)">Ri'US</span><span>KARES</span></a>
     <nav class="main" aria-label="Main">
       <a href="#what-we-do">What we do</a>
       <a href="#request">Request items</a>
@@ -185,7 +185,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
     <div class="wrap">
       <div>
         <h1>Treat people with <em>respect and dignity.</em></h1>
-        <p class="lede">That is where our work begins. Ri'us Kares quietly provides personal care essentials to children at school and stocks community pantries with the same essentials for families across west Georgia.</p>
+        <p class="lede">That is where our work begins. Ri'US KARES quietly provides personal care essentials to children at school and stocks community pantries with the same essentials for families across west Georgia.</p>
         <div class="actions">
           <a class="btn primary" href="#give">Ways to give</a>
           <a class="btn" href="#request">Request items for a student</a>
@@ -193,7 +193,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
       </div>
       <div class="emblem">
         <svg viewBox="0 0 120 84" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 44C40 31 39 8 52 8c5 0 8 4 8 7 0-3 3-7 8-7 13 0 12 23-8 36Z" fill="#e97865"/><path d="M53 66C36 60 23 46 21 30c-.6-5 5-6 7-2 5 12 13 20 25 25" stroke="#e97865"/><path d="M67 66c17-6 30-20 32-36 .6-5-5-6-7-2-5 12-13 20-25 25" stroke="#e97865"/></svg>
-        <div class="name">Ri'us <span>Kares</span></div>
+        <div class="name">Ri'US <span>KARES</span></div>
         <div class="values">Compassion · Dignity · Hope</div>
         <p class="promise-line">Providing essentials. Restoring confidence. Inspiring hope.</p>
       </div>
@@ -246,10 +246,65 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
         </ul>
       </div>
 
-      <div class="card soon">
-        <h3>Online requests are opening soon</h3>
-        <p>School staff will be able to tell us here what a student needs, such as soap, a toothbrush and toothpaste, deodorant, shampoo, period products or clean socks.</p>
-      </div>
+      <form class="card" id="request-form" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="req-school">School</label>
+            <input type="text" id="req-school" name="school" autocomplete="organization" required>
+          </div>
+          <div class="field">
+            <label for="req-role">You are a</label>
+            <select id="req-role" name="role">
+              <option>Counselor</option>
+              <option>School nurse</option>
+              <option>Teacher</option>
+              <option>Other school staff</option>
+              <option>Parent or guardian</option>
+              <option>Student</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="req-grade">Grade range</label>
+            <select id="req-grade" name="grade">
+              <option>Pre-K to 2nd</option>
+              <option>3rd to 5th</option>
+              <option>6th to 8th</option>
+              <option>9th to 12th</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="req-count">How many students</label>
+            <input type="number" id="req-count" name="count" min="1" value="1" inputmode="numeric">
+          </div>
+        </div>
+        <fieldset>
+          <legend>Items needed</legend>
+          <div class="checks">
+            <label><input type="checkbox" id="item-soap" name="items" value="Soap or body wash"> Soap or body wash</label>
+            <label><input type="checkbox" id="item-teeth" name="items" value="Toothbrush and toothpaste"> Toothbrush and toothpaste</label>
+            <label><input type="checkbox" id="item-deodorant" name="items" value="Deodorant"> Deodorant</label>
+            <label><input type="checkbox" id="item-shampoo" name="items" value="Shampoo and conditioner"> Shampoo and conditioner</label>
+            <label><input type="checkbox" id="item-hair" name="items" value="Hairbrush and hair ties"> Hairbrush and hair ties</label>
+            <label><input type="checkbox" id="item-period" name="items" value="Period products"> Period products</label>
+            <label><input type="checkbox" id="item-lotion" name="items" value="Lotion and lip balm"> Lotion and lip balm</label>
+            <label><input type="checkbox" id="item-wipes" name="items" value="Body wipes"> Body wipes</label>
+            <label><input type="checkbox" id="item-laundry" name="items" value="Laundry soap"> Laundry soap</label>
+            <label><input type="checkbox" id="item-socks" name="items" value="Socks and underwear"> Socks and underwear</label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="req-notes">Anything else we should know <span class="hint">(optional, please leave out names)</span></label>
+          <textarea id="req-notes" name="notes" rows="3"></textarea>
+        </div>
+        <div class="field">
+          <label for="req-email">Your email, so we can reply</label>
+          <input type="email" id="req-email" name="email" autocomplete="email">
+        </div>
+        <div><button class="btn primary" type="submit">Send request</button></div>
+        <div class="status" id="request-status" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </section>
 
@@ -294,16 +349,17 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
         <div class="way">
           <h3>Give money</h3>
           <p>Money lets us buy exactly what schools ask for, in bulk, when they ask for it.</p>
-          <p><strong>Online giving is coming soon.</strong></p>
+          <p><strong>Online giving is coming soon.</strong> Until then, email <a href="mailto:hello@riuskares.org">hello@riuskares.org</a>.</p>
         </div>
         <div class="way">
           <h3>Give items</h3>
           <p>New, unopened, full-size or travel-size care items. They go to students at school and to community pantries.</p>
-          <p><strong>Drop-off locations are coming soon.</strong></p>
+          <p><strong>Drop-off locations are coming soon.</strong> Until then, email <a href="mailto:hello@riuskares.org">hello@riuskares.org</a> to arrange a drop-off.</p>
         </div>
         <div class="way">
           <h3>Host a drive</h3>
           <p>Churches, businesses, classes and teams can collect care items for students and pantries.</p>
+          <a class="btn" href="mailto:hello@riuskares.org?subject=Hosting%20a%20drive">Email us about a drive</a>
         </div>
       </div>
     </div>
@@ -314,6 +370,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
       <div class="stack">
         <h2>Volunteer</h2>
         <p>An hour of your time goes a long way. Families, youth groups and coworkers are welcome.</p>
+        <a class="btn" href="mailto:hello@riuskares.org?subject=Volunteering" style="justify-self:start">Email us about volunteering</a>
       </div>
       <div class="stack">
         <h3>Jobs that need hands</h3>
@@ -330,12 +387,13 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
   <section id="about">
     <div class="wrap two">
       <div class="stack">
-        <h2>About Ri'us Kares</h2>
-        <p>Ri'us Kares is a nonprofit based in west Georgia. We help children in school with personal care items and other needs, and we stock community pantries with the same care items. Everything we do comes back to one belief: treat people with respect and dignity.</p>
+        <h2>About Ri'US KARES</h2>
+        <p>Ri'US KARES is a nonprofit based in west Georgia. We help children in school with personal care items and other needs, and we stock community pantries with the same care items. Everything we do comes back to one belief: treat people with respect and dignity.</p>
       </div>
       <div class="stack" id="contact">
         <h3>Contact</h3>
-        <p>Contact details are coming soon.</p>
+        <p>School staff, pantry hosts, donors and volunteers can all reach us by email.</p>
+        <p><a href="mailto:hello@riuskares.org"><strong>hello@riuskares.org</strong></a></p>
       </div>
     </div>
   </section>
@@ -344,9 +402,33 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: 
 
 <footer>
   <div class="wrap">
-    <div><strong style="color:var(--ink)">Ri'us Kares</strong> · West Georgia · riuskares.org</div>
+    <div><strong style="color:var(--ink)">Ri'US KARES</strong> · West Georgia · riuskares.org</div>
   </div>
 </footer>
+
+<script>
+document.getElementById('request-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var val = function (id) { return document.getElementById(id).value.trim(); };
+  var status = document.getElementById('request-status');
+  var items = Array.prototype.map.call(this.querySelectorAll('input[name="items"]:checked'), function (c) { return c.value; });
+  status.classList.add('show');
+  if (!val('req-school')) { status.textContent = 'Please enter the school so we know where to deliver.'; return; }
+  if (!items.length) { status.textContent = 'Please tick at least one item.'; return; }
+  var body = [
+    'School: ' + val('req-school'),
+    'Requested by: ' + val('req-role'),
+    'Grade range: ' + val('req-grade'),
+    'Number of students: ' + val('req-count'),
+    'Items needed:',
+    items.map(function (i) { return '  - ' + i; }).join('\n'),
+    'Notes: ' + (val('req-notes') || 'none'),
+    'Reply to: ' + (val('req-email') || 'not given')
+  ].join('\n');
+  status.innerHTML = 'Your email app should open with this request ready to send. If it does not, please email the details to <a href="mailto:hello@riuskares.org">hello@riuskares.org</a>.';
+  window.location.href = 'mailto:hello@riuskares.org?subject=' + encodeURIComponent('Care item request: ' + val('req-school')) + '&body=' + encodeURIComponent(body);
+});
+</script>
 
 </body>
 </html>
